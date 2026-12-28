@@ -2,7 +2,7 @@
 <h3 align="center">Web Development student &amp; aspiring Frontend Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=750&lines=Hi%20%F0%9F%91%8B%2C%20my%20name%20is%20Muhammad%20Siddiq;Web%20Development%20student%20%26%20aspiring%20Frontend%20Developer;HTML%20%E2%80%A2%20CSS%20%E2%80%A2%20JavaScript%20%E2%80%A2%20TypeScript;React%20%E2%80%A2%20Next.js;I%20use%20AI%20tools%20to%20learn%20faster%20%F0%9F%A4%96" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=760&lines=Hi%20%F0%9F%91%8B%2C%20my%20name%20is%20Muhammad%20Siddiq;Web%20Development%20student;Aspiring%20Frontend%20Developer;HTML%20%E2%80%A2%20CSS%20%E2%80%A2%20JavaScript%20%E2%80%A2%20TypeScript;React%20%E2%80%A2%20Next.js;I%20use%20AI%20tools%20to%20learn%20faster%20%F0%9F%A4%96" alt="Typing SVG" />
 </p>
 
 ---

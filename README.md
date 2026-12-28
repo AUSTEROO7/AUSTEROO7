@@ -37,3 +37,5 @@
 <p align="center"><i>⭐ Thanks for visiting my profile!</i></p>
 
 <!-- profile readme: Muhammad Siddiq / AUSTEROO7 -->
+
+<!-- keep learning, keep building -->

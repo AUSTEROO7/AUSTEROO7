@@ -29,6 +29,9 @@
 ## 📫 Connect with me
 
 <p align="left">
+  <a href="https://austeroo7.github.io" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-austeroo7.github.io-ffb454?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" />
+  </a>
   <a href="https://github.com/AUSTEROO7" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-AUSTEROO7-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>

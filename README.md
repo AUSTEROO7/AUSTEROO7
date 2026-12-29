@@ -44,3 +44,5 @@
 <!-- keep learning, keep building -->
 
 <!-- note 1 - keep learning, keep building -->
+
+<!-- note 7 - keep learning, keep building -->

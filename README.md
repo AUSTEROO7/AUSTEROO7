@@ -42,3 +42,5 @@
 <!-- profile readme: Muhammad Siddiq / AUSTEROO7 -->
 
 <!-- keep learning, keep building -->
+
+<!-- note 1 - keep learning, keep building -->
